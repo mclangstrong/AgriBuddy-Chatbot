@@ -1,2 +1,3 @@
 # AgriBuddy-Chatbot
 The Agribuddy Chatbot is a basic AI system that provides guidance on planting using a synthetic dataset. It interprets user queries about soil, watering, and crop care, delivering instant responses to assist beginners and small-scale farmers in managing basic agricultural tasks efficiently.
+The chatbot is trained on a synthetic dataset covering common planting scenarios, including soil preparation, watering schedules, and crop maintenance. It processes user input using natural language understanding to provide accurate guidance, making it a practical tool for beginners and small-scale farmers while demonstrating AI’s role in agricultural support.
